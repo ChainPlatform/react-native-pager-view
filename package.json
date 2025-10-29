@@ -1,0 +1,28 @@
+{
+  "name": "@chainplatform/pager",
+  "version": "0.1.0",
+  "description": "A powerful, cross-platform view pager component supporting Android, iOS, and Web — built for smooth, native-like swiping experiences. This is a lightweight, dependency-free pager that integrates perfectly with React Native and React Native Web, supporting gestures, animated transitions, and full control of pages.",
+  "main": "index.js",
+  "author": "Chain Platform <santran686@gmail.com> (https://chainplatform.net/)",
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "react-native",
+    "react-native-web",
+    "react-native-pager-view",
+    "@chainplatform/pager"
+  ],
+  "homepage": "https://github.com/ChainPlatform/react-native-pager-view",
+  "bugs": "https://github.com/ChainPlatform/react-native-pager-view/issues",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/ChainPlatform/react-native-pager-view.git"
+  },
+  "dependencies": {},
+  "peerDependencies": {
+    "react": ">=17",
+    "react-native": ">=0.72",
+    "react-native-web": ">=0.19.0",
+    "react-native-pager-view": ">=6.8.1"
+  }
+}
